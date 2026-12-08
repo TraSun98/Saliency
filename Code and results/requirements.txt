@@ -1,0 +1,5 @@
+# Python 3.11, Apple Silicon and Intel macOS
+tensorflow==2.18.1
+numpy>=1.26,<2.1
+h5py>=3.10,<4
+opencv-python>=4.8,<5
